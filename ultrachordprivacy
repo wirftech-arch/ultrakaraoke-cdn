@@ -1,0 +1,57 @@
+UltraChord
+Gizlilik Politikası
+Son güncelleme: 15 Nisan 2026
+1. Giriş
+Bu Gizlilik Politikası, UltraChord uygulamasının ("Uygulama") kullanıcılardan nasıl veri topladığını, kullandığını ve koruduğunu açıklamaktadır. UltraChord; mikrofon aracılığıyla gerçek zamanlı akor tespiti, enstrüman akortlama ve ses analizi işlevleri sunan bir müzik yardımcısı uygulamasıdır.
+Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.
+2. Toplanan Veriler
+2.1 Mikrofon (Ses) Verisi
+UltraChord, aşağıdaki işlevler için cihazınızın mikrofonuna erişim talep eder:
+•	Gerçek zamanlı akor tanıma ve analizi
+•	Enstrüman akortlama (pitch tespiti)
+•	BPM (tempo) analizi
+•	Tonalite ve melodi analizi
+ÖNEMLİ: Mikrofon aracılığıyla kaydedilen ses verileri yalnızca cihazınız üzerinde yerel olarak işlenir. Ses kayıtları hiçbir sunucuya gönderilmez, saklanmaz veya üçüncü taraflarla paylaşılmaz.
+2.2 Depolama Erişimi
+Uygulama, aşağıdaki amaçlarla cihazınızdaki müzik dosyalarına erişebilir:
+•	Kayıtlı müzik dosyalarının akor analizine yüklenmesi
+•	Kullanıcı tarafından seçilen ses dosyalarının işlenmesi
+Dosyalarınız yalnızca analiz sürecinde kullanılır; kopyalanmaz, iletilmez veya saklanmaz.
+2.3 Toplanmayan Veriler
+UltraChord aşağıdaki verileri kesinlikle toplamaz:
+•	Kişisel kimlik bilgileri (ad, e-posta, telefon numarası vb.)
+•	Konum verisi
+•	Kullanıcı hesabı veya oturum açma bilgileri
+•	Reklam tanımlayıcıları (manifest dosyasında devre dışı bırakılmıştır)
+•	Çerez veya takip verileri
+3. Verilerin Kullanım Amacı
+Erişilen veriler yalnızca şu amaçlarla kullanılır:
+•	Ses sinyallerinin gerçek zamanlı analizi ile akor, nota ve ritim tespiti
+•	Enstrüman akortlama işleminin yerel olarak gerçekleştirilmesi
+•	Kullanıcı tarafından yüklenen müzik dosyalarının analizi
+Hiçbir veri reklam, pazarlama veya profil oluşturma amacıyla kullanılmaz.
+4. Veri Paylaşımı ve Üçüncü Taraflar
+UltraChord herhangi bir kullanıcı verisini üçüncü taraflarla, iş ortaklarıyla veya reklam ağlarıyla paylaşmaz, satmaz veya kiralamaz.
+Uygulama internet bağlantısı gerektirmez; tüm ses işleme işlemleri cihazınız üzerinde yerel olarak (offline) gerçekleştirilir.
+5. Veri Güvenliği
+Uygulamada işlenen veriler şu güvenlik önlemleriyle korunmaktadır:
+•	Tüm ses işleme yalnızca cihaz belleğinde (RAM) gerçekleştirilir
+•	Ses verileri diske yazılmaz veya kalıcı olarak saklanmaz
+•	Reklam tanımlayıcısı (AD_ID) manifest dosyasında false olarak ayarlanmıştır
+•	Uygulama herhangi bir analitik veya izleme SDK'sı içermez
+6. Çocukların Gizliliği
+UltraChord, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamamaktadır. Uygulama herhangi bir kişisel veri toplamadığından, çocukların kullanımı için ek bir risk oluşturmamaktadır.
+7. Uygulama İzinleri
+Uygulama aşağıdaki Android izinlerini kullanmaktadır:
+•	android.permission.RECORD_AUDIO – Gerçek zamanlı ses analizi ve akort için zorunludur
+•	android.permission.READ_MEDIA_AUDIO – Müzik dosyası analizi için (Android 13+)
+•	android.permission.READ_EXTERNAL_STORAGE – Müzik dosyası analizi için (Android 12 ve altı)
+Mikrofon izni yalnızca aktif analiz veya akort oturumu sırasında kullanılır.
+8. Politika Değişiklikleri
+Bu gizlilik politikası zaman zaman güncellenebilir. Değişiklikler bu sayfada yayımlanacak ve "Son güncelleme" tarihi güncellenecektir. Uygulamayı kullanmaya devam etmeniz, güncel politikayı kabul ettiğiniz anlamına gelir.
+9. İletişim
+Bu gizlilik politikasıyla ilgili sorularınız için bizimle iletişime geçebilirsiniz:
+•	Uygulama: UltraChord
+•	Paket Adı: com.UltraChord.Tuner
+
+Bu politika 15 Nisan 2026 tarihinde yürürlüğe girmiştir.
