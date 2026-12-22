@@ -1,0 +1,158 @@
+UVP Video Player PRIVACY POLICY
+Effective Date: April 26, 2026 · Wi-RF Tech. Corporation
+1. INTRODUCTION
+This Privacy Policy explains how UltraVideo 4K ("the App") works with respect to your privacy.
+UltraVideo 4K does not collect, store, or transmit any personal data to external servers. All data
+generated within the App remains exclusively on your device. By installing or using the App you
+agree to the practices described below. The App is published on Google Play by Wi-RF Tech.
+Corporation.
+2. HOW THE APP WORKS — NO DATA COLLECTION
+UltraVideo 4K operates entirely on-device. The sections below describe what information the App
+uses locally and why — none of it is transmitted to or stored on any server operated by us.
+Network connectivity status (Wi-Fi / mobile data) — checked locally before attempting a stream
+connection. This check is performed on-device; no data is sent to our servers.
+Cloud-storage credentials (Google Drive / OneDrive) — authenticated via OAuth 2.0 / MSAL.
+Access tokens are stored locally on-device only and are never transmitted to UltraVideo servers.
+Live stream / M3U playlist URLs — stored only in the local Room database on your device.
+Private Folder PIN — stored locally in SharedPreferences on-device only; never transmitted.
+Media files (READ_MEDIA_VIDEO / READ_MEDIA_AUDIO) — required to list and play media files
+from your device. Files are read in-place; no copies are uploaded to any server.
+File operations — the App can rename and delete video files on your device using the Android
+MediaStore API, at your explicit request only. These operations are performed locally and are not
+logged or transmitted externally.
+Live stream recordings — saved directly to the Movies/UltraVideo folder on your device via the
+Android MediaStore API. No recording data is uploaded to external servers.
+3. PERMISSIONS DECLARED AND THEIR PURPOSE
+INTERNET
+Live stream playback, cloud integration (Google Drive / OneDrive), and Google AdMob ad delivery.
+ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE
+Check network connectivity on-device before attempting stream or cloud operations.
+CHANGE_WIFI_STATE / CHANGE_NETWORK_STATE
+Required by Android for Wi-Fi Direct (P2P) session management for screen casting to nearby
+devices.
+FOREGROUND_SERVICE
+Keeps video playback and stream recording active when the App is in the background.
+FOREGROUND_SERVICE_MEDIA_PLAYBACK
+Enables foreground playback notification with media controls on the lock-screen and notification
+shade.
+FOREGROUND_SERVICE_DATA_SYNC
+Allows the stream recording service to write recordings to device storage while the App is
+backgrounded.
+POST_NOTIFICATIONS
+Shows playback controls and recording status in the notification shade.
+READ_MEDIA_VIDEO / READ_MEDIA_AUDIO
+List and play local video and audio files on Android 13 and above.
+READ_EXTERNAL_STORAGE
+List and play local files on Android 12 and below.
+WRITE_EXTERNAL_STORAGE
+Write files on Android 9 and below.
+4. THIRD-PARTY SERVICES
+We do not sell or share your data. The following third-party SDKs are integrated into the App and
+have their own privacy practices:
+• Google AdMob — displays in-app advertisements. AdMob may collect device identifiers and
+usage data subject to Google's Privacy Policy (policies.google.com/privacy).
+• Google Drive API — accessed only when you explicitly sign in and grant permission. Google's
+Terms of Service apply.
+• Microsoft OneDrive (MSAL) — accessed only with your explicit consent. Microsoft's Privacy
+Statement applies.
+5. DATA RETENTION AND SECURITY
+All user-generated data (playlists, favourites, watch history, settings, Private Folder PIN) is stored
+in a local SQLite database or SharedPreferences on your device using Android Room. We do not
+operate servers that store your personal data. Data transmitted to third-party ad or cloud services
+is governed by those services' own policies.
+6. CHILDREN'S PRIVACY
+UltraVideo 4K is not directed at children under 13. We do not knowingly collect personal
+information from children. If you believe a child has provided personal information through the
+App, please contact us and we will delete it.
+7. CHANGES TO THIS POLICY
+We may update this Privacy Policy from time to time. The updated version will be published in the
+App and at sites.google.com/view/ultravideo4k/ana-sayfa. Where required by law, you will be
+notified in-app. Continued use after an update constitutes acceptance.
+8. CONTACT
+For questions about this Privacy Policy:
+wi-rf.tech@outlook.com
+Wi-RF Tech. Corporation
+UltraVideo 4K
+GİZLİLİK POLİTİKASI
+Yürürlük Tarihi: 26 Nisan 2026 · Wi-RF Tech. Corporation
+1. GİRİŞ
+Bu Gizlilik Politikası, UltraVideo 4K ("Uygulama") uygulamasının gizliliğinize ilişkin nasıl çalıştığını
+açıklar. UltraVideo 4K, harici sunuculara hiçbir kişisel veri toplamaz, saklamaz veya iletmez.
+Uygulama içinde oluşturulan tüm veriler yalnızca cihazınızda kalır. Uygulamayı yükleyerek veya
+kullanarak aşağıda açıklanan uygulamaları kabul etmiş olursunuz. Uygulama, Wi-RF Tech.
+Corporation tarafından Google Play'de yayımlanmaktadır.
+2. UYGULAMA NASIL ÇALIŞIR — VERİ TOPLANMAZ
+UltraVideo 4K tamamen cihaz üzerinde çalışır. Aşağıdaki bölümler, Uygulamanın yerel olarak
+hangi bilgileri kullandığını ve nedenini açıklamaktadır; bu bilgilerin hiçbiri tarafımızca işletilen
+herhangi bir sunucuya iletilmez veya orada saklanmaz.
+Ağ bağlantı durumu (Wi-Fi / mobil veri) — akış bağlantısı denenmeden önce cihaz üzerinde yerel
+olarak kontrol edilir. Bu kontrol cihazda gerçekleştirilir; sunucularımıza herhangi bir veri
+gönderilmez.
+Bulut depolama kimlik bilgileri (Google Drive / OneDrive) — OAuth 2.0 / MSAL aracılığıyla kimlik
+doğrulanır. Erişim belirteçleri yalnızca cihazda yerel olarak saklanır; UltraVideo sunucularına
+iletilmez.
+Canlı yayın / M3U oynatma listesi URL'leri — yalnızca cihazınızdaki yerel Room veritabanında
+saklanır.
+Özel Klasör PIN kodu — yalnızca cihazda SharedPreferences içinde yerel olarak saklanır; hiçbir
+zaman iletilmez.
+Medya dosyaları (READ_MEDIA_VIDEO / READ_MEDIA_AUDIO) — cihazınızdaki medya dosyalarını
+listelemek ve oynatmak için gereklidir. Dosyalar yerinde okunur; hiçbir sunucuya kopyası
+yüklenmez.
+Dosya işlemleri — Uygulama, Android MediaStore API'sini kullanarak yalnızca sizin açık isteğiniz
+üzerine cihazınızdaki video dosyalarını yeniden adlandırabilir ve silebilir. Bu işlemler yerel olarak
+gerçekleştirilir; günlüğe kaydedilmez veya dışarıya iletilmez.
+Canlı yayın kayıtları — Android MediaStore API aracılığıyla doğrudan cihazınızdaki
+Movies/UltraVideo klasörüne kaydedilir. Hiçbir kayıt verisi harici sunuculara yüklenmez.
+3. BEYAN EDİLEN İZİNLER VE AMAÇLARI
+INTERNET
+Canlı yayın oynatma, bulut entegrasyonu (Google Drive / OneDrive) ve Google AdMob reklam
+teslimatı.
+ACCESS_NETWORK_STATE / ACCESS_WIFI_STATE
+Akış veya bulut işlemleri başlatılmadan önce ağ bağlantısının cihaz üzerinde kontrol edilmesi.
+CHANGE_WIFI_STATE / CHANGE_NETWORK_STATE
+Yakındaki cihazlara ekran yayını için Wi-Fi Direct (P2P) oturumu yönetimi amacıyla Android
+tarafından zorunlu kılınmaktadır.
+FOREGROUND_SERVICE
+Uygulama arka plandayken video oynatma ve canlı yayın kaydının kesintisiz devam etmesini
+sağlar.
+FOREGROUND_SERVICE_MEDIA_PLAYBACK
+Kilit ekranı ve bildirim çekmecesinde medya kontrolleriyle ön plan oynatma bildirimini etkinleştirir.
+FOREGROUND_SERVICE_DATA_SYNC
+Uygulama arka plandayken canlı yayın kayıt servisinin kayıtları cihaz depolama alanına yazmasını
+sağlar.
+POST_NOTIFICATIONS
+Oynatma kontrollerini ve kayıt durumunu bildirim çekmecesinde gösterir.
+READ_MEDIA_VIDEO / READ_MEDIA_AUDIO
+Android 13 ve üzerinde yerel video ve ses dosyalarını listeler ve oynatır.
+READ_EXTERNAL_STORAGE
+Android 12 ve altında yerel dosyaları listeler ve oynatır.
+WRITE_EXTERNAL_STORAGE
+Android 9 ve altında dosya yazmak için kullanılır.
+4. ÜÇÜNCÜ TARAF HİZMETLER
+Verilerinizi satmıyor veya paylaşmıyoruz. Uygulamaya entegre edilmiş aşağıdaki üçüncü taraf
+SDK'ların kendi gizlilik uygulamaları bulunmaktadır:
+• Google AdMob — uygulama içi reklam görüntüler. AdMob, Google'ın Gizlilik Politikasına
+(policies.google.com/privacy) tabi olarak cihaz tanımlayıcıları ve kullanım verisi toplayabilir.
+• Google Drive API — yalnızca açıkça oturum açıp izin verdiğinizde erişilir. Google'ın Hizmet
+Şartları geçerlidir.
+• Microsoft OneDrive (MSAL) — yalnızca açık rızanızla erişilir. Microsoft'un Gizlilik Bildirimi
+geçerlidir.
+5. VERİ SAKLAMA VE GÜVENLİK
+Kullanıcı tarafından oluşturulan tüm veriler (oynatma listeleri, favoriler, izleme geçmişi, ayarlar,
+Özel Klasör PIN kodu) Android Room kullanılarak cihazınızdaki yerel bir SQLite veritabanında veya
+SharedPreferences içinde saklanır. Kişisel verilerinizi depolayan sunucularımız bulunmamaktadır.
+Üçüncü taraf reklam veya bulut hizmetlerine iletilen veriler, bu hizmetlerin kendi politikaları
+kapsamındadır.
+6. ÇOCUKLARIN GİZLİLİĞİ
+UltraVideo 4K, 13 yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi
+toplamayız. Bir çocuğun Uygulama aracılığıyla kişisel bilgi sağladığını düşünüyorsanız, lütfen
+bizimle iletişime geçin; bilgileri sileceğiz.
+7. POLİTİKA DEĞİŞİKLİKLERİ
+Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Güncellenmiş sürüm Uygulamada ve
+sites.google.com/view/ultravideo4k/ana-sayfa adresinde yayınlanacaktır. Yasa gerektirdiği
+durumlarda uygulama içi bildirimle bilgilendirileceksiniz. Güncellemeden sonra uygulamayı
+kullanmaya devam etmek kabul anlamına gelir.
+8. İLETİŞİM
+Bu Gizlilik Politikasına ilişkin sorularınız için:
+wi-rf.tech@outlook.com
+Wi-RF Tech. Corporation
